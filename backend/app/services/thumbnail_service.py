@@ -1,0 +1,1 @@
+#backend\app\services\thumbnail_service.py

@@ -1,0 +1,126 @@
+# ==========================================
+# OS
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Python
+# ==========================================
+
+backend/venv/
+venv/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+
+# ==========================================
+# Database
+# ==========================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+backend/local.db
+backend/database.db
+
+# ==========================================
+# Environment Variables
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+
+# ==========================================
+# FFmpeg / Video Outputs
+# ==========================================
+
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# ==========================================
+# Storage
+# Keep folder structure
+# Ignore generated files
+# ==========================================
+
+storage/**
+
+!storage/
+!storage/.gitkeep
+
+!storage/uploads/
+!storage/uploads/.gitkeep
+
+!storage/chunks/
+!storage/chunks/.gitkeep
+
+!storage/scenes/
+!storage/scenes/.gitkeep
+
+!storage/tracking/
+!storage/tracking/.gitkeep
+
+!storage/temp/
+!storage/temp/.gitkeep
+
+# ==========================================
+# Tracking JSON Outputs
+# ==========================================
+
+*.json
+
+# Allow config json if needed later
+!package-lock.json
+!tsconfig.json
+
+# ==========================================
+# Next.js
+# ==========================================
+
+frontend/.next/
+frontend/out/
+
+# ==========================================
+# Node
+# ==========================================
+
+frontend/node_modules/
+node_modules/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# IDE
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# Misc
+# ==========================================
+
+coverage/
+dist/
+build/
